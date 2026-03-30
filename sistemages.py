@@ -24,7 +24,7 @@ def add_news():
 def consult_list ():
 
     if not z:
-        print ("the student list isn't on the list")
+        print ("the student isn't on the list")
     
     else:
         for e in z:
@@ -34,25 +34,25 @@ def consult_list ():
 '''3.find a'''
 def find_e():
     ''' asking some data of the student'''
-    id =(int(input("what is your id card? \n")))
+    idc =(float(input("what is your id card? \n")))
     ''' this a bool variable'''
     found= False
     ''' this "for" let me know what is the status of the id.'''
     '''  it's not found, return false and close the loop'''
     for e in z:
-        if id == (e[id]):
-            print ("this id was found")
+        if idc == (e["idcard"]):
+            print (f"this idcard was found")
             found=True
             return e
         elif not found:
-            print ("the id wasn't found")
+            print ("the idcard wasn't found")
 
 ''' this function let me change the students's name or id or some data that we need to change'''
 '''4.update'''
 def Up_date():
     newdata= add_news()
     
-    if Up_date is None:
+    if newdata is None:
         print ("student wasn't found")
         return
 
@@ -111,10 +111,11 @@ while adm:
         add_news()
 
     elif Select_op =="2":
-        consult_list()
+        allist = consult_list()
+        print ("allist")
     
     elif Select_op =="3":
-        Find_e()
+        est= find_e()
 
     elif Select_op =="4":
         Up_date()
